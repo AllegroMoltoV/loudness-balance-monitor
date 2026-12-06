@@ -1,5 +1,7 @@
 # 音量バランスモニター / Loudness Balance Monitor
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/loudness-balance-monitor)
+
 OBS Studioで声とBGMのラウドネスバランスを確認するプラグインです。ラウドネスとは、人が感じる音の大きさを表す尺度です。
 
 リアルタイムモニタで現在の状態を確認し、録音モニタでOBSの最終ミックスを録音・試聴できます。配信前に声の聞こえやすさや音割れのおそれを確認し、OBSの音量設定を見直す際に使ってください。
@@ -284,3 +286,11 @@ GPL-2.0 (same as OBS Studio)
 ## Author
 
 AllegroMoltoV - [https://www.allegromoltov.jp](https://www.allegromoltov.jp)
+
+---
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://a11v.dev/logo-on-dark.svg"><img src="https://a11v.dev/logo-on-light.svg" alt="a11v lab" width="120"></picture>
+
+by [a11v lab](https://a11v.dev/loudness-balance-monitor).
+
+a11v lab のロゴは、このリポジトリのライセンスの対象外です。 / The a11v lab logo is not covered by this repository's license.
