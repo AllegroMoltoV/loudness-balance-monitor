@@ -90,6 +90,10 @@ OBSの最終ミックスを録音し、指定した出力デバイスで試聴�
 
 macOSのIntel実機と古いOS、Linuxの他ディストリビューションとFlatpak版OBSでは動作を確認していません。CIの仮想音声による検証には、各ユーザーの物理デバイスでの試聴を含みません。検証の詳細は[OBS 33基準環境の報告](docs/reports/2026-11-06-obs33-baseline.md)と[録音モニタの数値・音声検証](docs/reports/2026-11-07-unified-monitor-validation.md)を参照してください。
 
+## 配布ファイルの確認
+
+展開前に、ダウンロードしたファイルのSHA-256を計算します。WindowsのPowerShellでは、`Get-FileHash -Algorithm SHA256 -LiteralPath "ファイルのパス"`の引数に実際のパスを指定します。GitHub Releasesで同じバージョン、同じファイル名の`sha256:`に続く値と照合し、一致したファイルだけを使ってください。
+
 ## インストール
 
 ### Windows
