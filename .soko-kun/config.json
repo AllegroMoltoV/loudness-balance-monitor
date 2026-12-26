@@ -1,1 +1,9 @@
-{"name": "音量バランスモニター / Loudness Balance Monitor", "os": ["windows"]}
+{
+  "name": "音量バランスモニター / Loudness Balance Monitor",
+  "os": [
+    "windows"
+  ],
+  "paidFeatures": false,
+  "paidServices": [],
+  "restrictedAssets": false
+}
